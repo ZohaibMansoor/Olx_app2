@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OLX </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">OLX </div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <select id="categoryFilter">
+        <option value="">All Categories</option>
+      </select>
+    </div>
+    <div id="authSection">
+      <button id="signupBtn">Signup</button>
+      <button id="signinBtn">Signin</button>
+    </div>
+    <div id="profileSection" style="display:none;"></div>
+    <button id="sellBtn" disabled>+ SELL</button>
+  </nav>
+
+  <!-- Ads Section -->
+  <h2 class="heading">Fresh Recommendations</h2>
+  <div id="loader" class="loader">Loading ads...</div>
+  <div id="adsContainer" class="ads"></div>
+
+  <!-- Modal for Product Details -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="closeBtn">&times;</span>
+      <img id="modalImage" src="" alt="Product">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <p><b id="modalPrice"></b></p>
+      <small id="modalCategory"></small><br>
+      <small id="modalBrand"></small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
